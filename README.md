@@ -97,3 +97,8 @@ python run.py
 For convenience, a preprocessed sample video has been provided in the `enhanced_video/` folder.
 
 Running `run.py` will use this enhanced video directly so you can quickly test the pipeline without waiting for preprocessing.
+
+## Contributors
+- 송서원
+- 윤채림 (@ycr112)
+- 우수정
